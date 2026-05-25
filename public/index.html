@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Гра в слова | Word Chain</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="glow-text">Гра в слова</h1>
+
+        <div id="login-screen">
+            <input type="text" id="playerName" placeholder="Ваше ім'я" />
+            <button id="btnCreate" class="btn-neon">Створити гру</button>
+            <div class="divider"><span>або</span></div>
+            <input type="text" id="joinRoomId" placeholder="Код гри (напр. AB12CD)" />
+            <button id="btnJoin" class="btn-neon">Підключитися</button>
+        </div>
+
+        <div id="lobby-screen" class="hidden">
+            <div class="room-info">
+                <h2>Кімната: <span id="displayRoomId" class="highlight"></span></h2>
+            </div>
+            <h3>Гравці:</h3>
+            <ul id="playersList" class="custom-list"></ul>
+            <button id="btnStart" class="btn-neon hidden">Почати гру</button>
+            <button class="btn-danger btnLeave">Повернутися в меню</button>
+        </div>
+
+        <div id="game-screen" class="hidden">
+            <div class="game-header">
+                <h2 id="turnIndicator">Очікування...</h2>
+                <button class="btn-danger-small btnLeave">Вийти</button>
+            </div>
+            
+            <div class="letter-box">
+                Остання літера: <strong id="lastLetterDisplay">-</strong>
+            </div>
+            
+            <div id="wordHistory"></div>
+
+            <div class="controls">
+                <input type="text" id="wordInput" placeholder="Введіть слово..." />
+                <button id="btnSubmitWord" class="btn-neon">Відправити</button>
+                <button id="btnSkipTurn" class="btn-warning">Здатися</button>
+            </div>
+            <p id="errorMessage" class="error"></p>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

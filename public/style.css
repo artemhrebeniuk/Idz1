@@ -1,0 +1,176 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at top left, #1a1a24, #0d0d12);
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: rgba(30, 30, 40, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 16px;
+    width: 400px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5), 0 0 15px rgba(188, 19, 254, 0.2);
+}
+
+h1.glow-text {
+    text-align: center;
+    margin-top: 0;
+    background: linear-gradient(90deg, #00f3ff, #bc13fe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 20px rgba(188, 19, 254, 0.3);
+}
+
+.hidden { display: none !important; }
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    box-sizing: border-box;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(0, 0, 0, 0.3);
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #00f3ff;
+    box-shadow: 0 0 10px rgba(0, 243, 255, 0.2);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Неонова кнопка з переливом */
+.btn-neon {
+    background: linear-gradient(45deg, #bc13fe, #00f3ff);
+    color: white;
+    box-shadow: 0 4px 15px rgba(188, 19, 254, 0.4);
+}
+
+.btn-neon:hover {
+    box-shadow: 0 6px 20px rgba(0, 243, 255, 0.6);
+    transform: translateY(-2px);
+}
+
+/* Кнопка повернення/виходу */
+.btn-danger {
+    background: transparent;
+    border: 1px solid #ff4757;
+    color: #ff4757;
+}
+
+.btn-danger:hover {
+    background: rgba(255, 71, 87, 0.1);
+    box-shadow: 0 0 15px rgba(255, 71, 87, 0.4);
+}
+
+.btn-danger-small {
+    background: transparent;
+    border: 1px solid #ff4757;
+    color: #ff4757;
+    padding: 5px 10px;
+    width: auto;
+    font-size: 12px;
+}
+
+.btn-warning {
+    background: #ff9f43;
+    color: #2d2d2d;
+}
+
+.divider {
+    text-align: center;
+    margin: 15px 0;
+    color: #888;
+    position: relative;
+}
+
+.divider::before, .divider::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.divider::before { left: 0; }
+.divider::after { right: 0; }
+
+.highlight {
+    color: #00f3ff;
+    letter-spacing: 2px;
+}
+
+.custom-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.custom-list li {
+    background: rgba(255, 255, 255, 0.05);
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    border-left: 3px solid #bc13fe;
+}
+
+.game-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.game-header h2 { margin: 0; font-size: 1.2em; }
+
+.letter-box {
+    text-align: center;
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    padding: 10px;
+    background: rgba(0, 243, 255, 0.1);
+    border-radius: 8px;
+    border: 1px solid rgba(0, 243, 255, 0.3);
+}
+
+#wordHistory {
+    height: 180px;
+    overflow-y: auto;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.error { color: #ff4757; text-align: center; font-size: 0.9em; min-height: 20px; }
+.system-msg { color: #00f3ff; font-size: 0.85em; font-style: italic; opacity: 0.8; }
